@@ -44,6 +44,8 @@ AI-assisted analysis and evidence-based reporting.
 
 **Website:** [www.oblidia.fr](https://www.oblidia.fr)
 
+**Public technical showcase:** [Architecture and synthetic audit examples](https://github.com/Guernot/oblidia-showcase)
+
 ## Professional experience
 
 My background includes international Sales Operations and commercial
