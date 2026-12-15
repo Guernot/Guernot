@@ -23,18 +23,26 @@ Based in Paris, France | International mindset
 
 ## Current project
 
-### GDPR Audit Automation
+### [Oblidia](https://www.oblidia.fr) — GDPR Audit Automation
 
-Developing an automated technical privacy auditing solution designed
-to analyse website behaviour and generate evidence-based reports.
+Developing an independent RegTech solution for automated technical
+GDPR auditing, combining browser automation, data analytics,
+AI-assisted analysis and evidence-based reporting.
 
-- Automated browser testing and data collection
+**Key capabilities:**
+
+- Automated website auditing and browser testing
 - Cookie and consent management analysis
-- Tracking technology detection
-- Evidence collection and structured reporting
-- Rule-based assessment and validation
+- Tracking technology and third-party service detection
+- Analysis of website behaviour before and after consent choices
+- Technical evidence collection and validation
+- Rule-based assessment and automated report generation
 
-**Technology:** Python, Playwright, AI-assisted analysis
+**Technology stack:** Python, Playwright, AI, Git
+
+**Status:** Under active development
+
+**Website:** [www.oblidia.fr](https://www.oblidia.fr)
 
 ## Professional experience
 
@@ -44,15 +52,17 @@ performance management, with experience in:
 - Revenue forecasting and pipeline management
 - Budget planning and variance analysis
 - Commercial performance dashboards
-- CRM administration and data quality
+- Salesforce administration and CRM data quality
+- Sales performance monitoring and KPI analysis
 - Cross-functional business process optimisation
+- International stakeholder management
 
 ## Tools & Technologies
 
-**Business Intelligence**
+**Business Intelligence & Data Analytics**
 - Power BI, Excel, Power Query
 
-**Enterprise Systems**
+**Enterprise Systems & CRM**
 - Salesforce, SAP
 
 **Development & Automation**
@@ -63,9 +73,9 @@ performance management, with experience in:
 
 ## Portfolio roadmap
 
-- AI-powered financial reporting
+- AI-powered financial reporting and variance analysis
 - Sales forecasting and pipeline analytics
-- Business workflow automation
+- Intelligent business workflow automation
 - Market intelligence and strategic monitoring
 
 ## Academic background
@@ -74,7 +84,11 @@ Master's Degree in Business Development & Project Management
 
 ## Let's connect
 
-- Based in Paris, France
-- French & English
-- Open to international professional collaborations
-- Website: [Oblidia](https://www.oblidia.fr)
+Open to professional opportunities, consulting assignments
+and international collaborations.
+
+- 📍 Location: Paris, France
+- 🌍 Languages: French & English
+- 📧 Email: [exantusguernot@yahoo.fr](mailto:exantusguernot@yahoo.fr)
+- 💼 [LinkedIn](https://www.linkedin.com/in/guernot-exantus-02285390/)
+- 🌐 [Oblidia](https://www.oblidia.fr)
