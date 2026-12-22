@@ -11,6 +11,16 @@ to real-world business challenges.
 
 Based in Paris, France | International mindset
 
+## Featured portfolio projects
+
+| Project | What it demonstrates | Explore |
+| --- | --- | --- |
+| Commercial Performance Intelligence | SQL data modelling, bookings vs operating plan and prior year, customer/product analytics, forecast coverage, sales incentives (SIP), Power BI-ready data and DAX | [Live dashboard](https://guernot.github.io/commercial-performance-intelligence/) · [Source & documentation](https://github.com/Guernot/commercial-performance-intelligence) |
+| AI Financial Reporting & Revenue Operations | FP&A reporting, CRM pipeline analysis, forecasting, revenue planning, and statistical sales forecast copilot | [Financial reporting](https://guernot.github.io/ai-financial-reporting/) · [CRM](https://guernot.github.io/ai-financial-reporting/crm.html) · [Planning](https://guernot.github.io/ai-financial-reporting/planning.html) · [Copilot](https://guernot.github.io/ai-financial-reporting/copilot.html) · [Source](https://github.com/Guernot/ai-financial-reporting) |
+| Oblidia | Automated technical privacy auditing and evidence-based reporting | [Technical showcase](https://github.com/Guernot/oblidia-showcase) · [Website](https://www.oblidia.fr) |
+
+Public analytics demonstrations use entirely synthetic data; no employer, customer or confidential business records are published.
+
 ## Core expertise
 
 | Business | Technology |
@@ -73,11 +83,9 @@ performance management, with experience in:
 **Current areas of exploration**
 - AI Agents, n8n, Make, API and MCP integrations
 
-## Portfolio roadmap
+## Next portfolio projects
 
-- AI-powered financial reporting and variance analysis
-- Sales forecasting and pipeline analytics
-- Intelligent business workflow automation
+- CRM data quality and intelligent business workflow automation
 - Market intelligence and strategic monitoring
 
 ## Academic background
