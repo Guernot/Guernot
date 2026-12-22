@@ -15,6 +15,7 @@ Based in Paris, France | International mindset
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
+| AI Market Intelligence & Strategic Monitoring | Market and opportunity screening, source triangulation, confidence-adjusted prioritisation, analyst decisions, evidence-linked executive briefing and optional AI review | [Live monitor](https://guernot.github.io/ai-market-intelligence/) · [Source & methodology](https://github.com/Guernot/ai-market-intelligence) |
 | AI Business Intelligence Agent | Bilingual bounded natural-language analysis, parameterised read-only SQLite, evidence-backed KPI summaries, optional LLM function-calling planner | [Live demo](https://guernot.github.io/ai-business-intelligence-agent/) · [Source & methodology](https://github.com/Guernot/ai-business-intelligence-agent) |
 | CRM Data Quality & Workflow Automation | Six-stage CRM quality controls, prioritised exceptions, preventive pipeline hygiene, local REST API, controlled remediation and dry-run n8n workflow templates | [Live workspace](https://guernot.github.io/crm-data-quality-automation/) · [Source & integration guide](https://github.com/Guernot/crm-data-quality-automation) |
 | Commercial Performance Intelligence | SQL data modelling, bookings vs operating plan and prior year, customer/product analytics, forecast coverage, sales incentives (SIP), Power BI-ready data and DAX | [Live dashboard](https://guernot.github.io/commercial-performance-intelligence/) · [Source & documentation](https://github.com/Guernot/commercial-performance-intelligence) |
@@ -84,10 +85,6 @@ performance management, with experience in:
 
 **Current areas of exploration**
 - AI Agents, n8n, Make, API and MCP integrations
-
-## Next portfolio projects
-
-- Market intelligence and strategic monitoring
 
 ## Academic background
 
