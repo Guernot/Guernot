@@ -15,6 +15,7 @@ Based in Paris, France | International mindset
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
+| CRM Data Quality & Workflow Automation | Six-stage CRM quality controls, prioritised exceptions, preventive pipeline hygiene, local REST API, controlled remediation and dry-run n8n workflow templates | [Live workspace](https://guernot.github.io/crm-data-quality-automation/) · [Source & integration guide](https://github.com/Guernot/crm-data-quality-automation) |
 | Commercial Performance Intelligence | SQL data modelling, bookings vs operating plan and prior year, customer/product analytics, forecast coverage, sales incentives (SIP), Power BI-ready data and DAX | [Live dashboard](https://guernot.github.io/commercial-performance-intelligence/) · [Source & documentation](https://github.com/Guernot/commercial-performance-intelligence) |
 | AI Financial Reporting & Revenue Operations | FP&A reporting, CRM pipeline analysis, forecasting, revenue planning, and statistical sales forecast copilot | [Financial reporting](https://guernot.github.io/ai-financial-reporting/) · [CRM](https://guernot.github.io/ai-financial-reporting/crm.html) · [Planning](https://guernot.github.io/ai-financial-reporting/planning.html) · [Copilot](https://guernot.github.io/ai-financial-reporting/copilot.html) · [Source](https://github.com/Guernot/ai-financial-reporting) |
 | Oblidia | Automated technical privacy auditing and evidence-based reporting | [Technical showcase](https://github.com/Guernot/oblidia-showcase) · [Website](https://www.oblidia.fr) |
@@ -85,7 +86,7 @@ performance management, with experience in:
 
 ## Next portfolio projects
 
-- CRM data quality and intelligent business workflow automation
+- AI Business Intelligence Agent (SQL-driven KPI analysis and management summaries)
 - Market intelligence and strategic monitoring
 
 ## Academic background
