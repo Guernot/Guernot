@@ -26,6 +26,19 @@ Based in Paris, France | International mindset
 
 Public analytics demonstrations use entirely synthetic data; no employer, customer or confidential business records are published.
 
+## Practical code snippets
+
+[Browse all public Gists](https://gist.github.com/Guernot) — small, standalone examples complementing the portfolio case studies.
+
+| Area | Resources |
+| --- | --- |
+| FP&A & forecasting | [Budget variance](https://gist.github.com/Guernot/44a5f4f833c6e9efaca0cb17ae5b5d58) · [Forecast accuracy & bias](https://gist.github.com/Guernot/d6ecb92c105b002acd314b335c3b7647) · [Executive reporting](https://gist.github.com/Guernot/ed0416ee8f6748ad61fab1054d151def) |
+| Revenue & Sales Operations | [Weighted pipeline forecast](https://gist.github.com/Guernot/0dc8704523f92b96afb7b08e93bebea2) · [Renewal risk](https://gist.github.com/Guernot/c7732ca0f2d928b79277bd4b37a4008a) · [Sales incentives](https://gist.github.com/Guernot/396202aeefedc532ad1b00af21ec402c) |
+| CRM & Business Intelligence | [SQL CRM quality controls](https://gist.github.com/Guernot/7c11dceaae797ce778a0fe74e084235f) · [Power BI DAX measures](https://gist.github.com/Guernot/f6b3589d7e2b72b305d5dcba46d5a91a) · [Power Query cleaning](https://gist.github.com/Guernot/666f22a8dce73044e643e95a6e113bdd) |
+| AI-assisted analytics | [Evidence-first BI assistant prompt](https://gist.github.com/Guernot/e981d448ea8d6c34f6991855f5b605ef) |
+
+All examples use fictional data. Python scripts and SQLite checks were exercised on synthetic examples; DAX and Power Query are templates requiring validation in their native engines.
+
 ## Core expertise
 
 | Business | Technology |
